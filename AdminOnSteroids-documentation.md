@@ -1,15 +1,3 @@
-AdminOnSteroids
-========================
-
-Various ProcessWire admin tweaks to boost productivity. 
-
-See more at
-
- - [AdminOnSteroids on ProcessWire forums](https://processwire.com/talk/topic/13389-adminonsteroids/)
- - [AdminOnSteroids on ProcessWire Modules Directory](http://modules.processwire.com/modules/admin-on-steroids/)
-
-
-
 ## Install
 
 1. Install the module as usual (see help [here](http://modules.processwire.com/install-uninstall/)).
