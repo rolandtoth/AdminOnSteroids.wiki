@@ -79,7 +79,7 @@ If a submodule is configurable, its panel has a "cog" icon in the bottom-right c
 
 *Available submodules (v0.8.3):*
 
-![Submodules](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-submodules.png "Submodules")
+![Submodules](https://rolandtoth.hu/pic/aos/aos-submodules.png "Submodules")
 
 **Restrict submodules by role**
 
@@ -89,7 +89,7 @@ By default each submodule is available for all roles. Adding a role will restric
 
 *Roles dropdown:*
 
-![Roles](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-roles.png "Roles")
+![Roles](https://rolandtoth.hu/pic/aos/aos-roles.png "Roles")
 
 Notes:
 
@@ -180,11 +180,11 @@ A few usability mods targetting the default admin theme.
 
 *asmSelect field after enabling AsmTweaks:*
 
-![AsmTweaks](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-asmtweaks.png "AsmTweaks")
+![AsmTweaks](https://rolandtoth.hu/pic/aos/aos-asmtweaks.png "AsmTweaks")
 
 *Template editor width divisions:*
 
-![Width divisions](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-width-divisions.png "Width divisions")
+![Width divisions](https://rolandtoth.hu/pic/aos/aos-width-divisions.png "Width divisions")
 
 
 
@@ -220,7 +220,7 @@ The Keep TextSelection plugin currently doesn't work with the dialog source mode
 
 *CKEaddons configuration section:*
 
-![CKEaddons](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-ckeaddons.png "CKEaddons")
+![CKEaddons](https://rolandtoth.hu/pic/aos/aos-ckeaddons.png "CKEaddons")
 
 **Skin**
 
@@ -230,7 +230,7 @@ Note that the setting "Enabled fields" has no effect on the skin.
 
 *CKEditor field toolbar with extra plugins and LightWire skin:*
 
-![CKEaddons-editor](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-ckeaddons-editor.png "CKEaddons-editor")
+![CKEaddons-editor](https://rolandtoth.hu/pic/aos/aos-ckeaddons-editor.png "CKEaddons-editor")
 
 **Enabled fields**
 
@@ -280,15 +280,15 @@ Note that this template edit link doesn't respect the target you've set in the m
 
 *Template edit link when hovering on a page title:*
 
-![TemplateEditLink](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-templateeditlink.png "TemplateEditLink")
+![TemplateEditLink](https://rolandtoth.hu/pic/aos/aos-templateeditlink.png "TemplateEditLink")
 
 *Template edit link on pagelist:*
 
-![TemplateEditLinkPagelist](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-templateeditlink-pagelist.png "TemplateEditLinkPagelist")
+![TemplateEditLinkPagelist](https://rolandtoth.hu/pic/aos/aos-templateeditlink-pagelist.png "TemplateEditLinkPagelist")
 
 *Edit link on field hover:*
 
-![FieldEditLink](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-fieldeditlink.png "FieldEditLink")
+![FieldEditLink](https://rolandtoth.hu/pic/aos/aos-fieldeditlink.png "FieldEditLink")
 
 
 
@@ -302,11 +302,11 @@ Note that this template edit link doesn't respect the target you've set in the m
 
 *Filter box and download asset link:*
 
-![FilefieldTweaks](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-filefieldtweaks.png "FilefieldTweaks")
+![FilefieldTweaks](https://rolandtoth.hu/pic/aos/aos-filefieldtweaks.png "FilefieldTweaks")
 
 *Show image titles in the image select dialog:*
 
-![ShowImageTitles](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-filefieldtweaks-imagetitles.png "ShowImageTitles")
+![ShowImageTitles](https://rolandtoth.hu/pic/aos/aos-filefieldtweaks-imagetitles.png "ShowImageTitles")
 
 
 
@@ -338,7 +338,7 @@ Settings can be configured separately for CKEditor fields.
 
 *Overlay and flashing save icon after hitting ctrl+s:*
 
-![Hotkeys](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-hotkeys-save-overlay.png "Hotkeys")
+![Hotkeys](https://rolandtoth.hu/pic/aos/aos-hotkeys-save-overlay.png "Hotkeys")
 
 
 
@@ -357,7 +357,7 @@ Note: for button modes you can use the middle mouse button to open the URL in a 
 
 *Test link button added to an URL field:*
 
-![InputfieldURLChecker](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-inputfieldurlchecker.png "InputfieldURLChecker")
+![InputfieldURLChecker](https://rolandtoth.hu/pic/aos/aos-inputfieldurlchecker.png "InputfieldURLChecker")
 
 
 
@@ -413,15 +413,15 @@ Long-clicking on Edit or View links on the Page tree opens a modal to edit/view 
 
 *Admin language switcher:*
 
-![AdminLangSwitcher](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-adminlangswitcher.png "AdminLangSwitcher")
+![AdminLangSwitcher](https://rolandtoth.hu/pic/aos/aos-adminlangswitcher.png "AdminLangSwitcher")
 
 *Hovering on the Save button when HoverDropdown is enabled:*
 
-![HoverDropdown](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-hoversavedropdown.png "HoverDropdown")
+![HoverDropdown](https://rolandtoth.hu/pic/aos/aos-hoversavedropdown.png "HoverDropdown")
 
 *Admin columns example:*
 
-![AdminColumns](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-admincolumns.png "AdminColumns")
+![AdminColumns](https://rolandtoth.hu/pic/aos/aos-admincolumns.png "AdminColumns")
 
 Putting the "aos_column_break" field inside a tab is not allowed. See how to add columns to tabs below.
 
@@ -460,21 +460,21 @@ However, you can navigate paginated tables using ctrl+right and ctrl+left hotkey
 
 *Extra Check All/Remove all button on confirmation page:*
 
-![RemoveAllFields](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-remove-all-fields.png "RemoveAllFields"
+![RemoveAllFields](https://rolandtoth.hu/pic/aos/aos-remove-all-fields.png "RemoveAllFields"
 
 *Centered login page:*
 
-![CenterLogin](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-centerlogin.png "CenterLogin")
+![CenterLogin](https://rolandtoth.hu/pic/aos/aos-centerlogin.png "CenterLogin")
 
 *Filter boxes on various places:*
 
-![FilterboxFields](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-dtfilter-fields.png "FilterboxFields")
+![FilterboxFields](https://rolandtoth.hu/pic/aos/aos-dtfilter-fields.png "FilterboxFields")
 
-![FilterboxBCE](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-dtfilter-bce.png "FilterboxBCE")
+![FilterboxBCE](https://rolandtoth.hu/pic/aos/aos-dtfilter-bce.png "FilterboxBCE")
 
-![FilterboxPermissions](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-dtfilter-permissions.png "FilterboxPermissions")
+![FilterboxPermissions](https://rolandtoth.hu/pic/aos/aos-dtfilter-permissions.png "FilterboxPermissions")
 
-![FilterboxTranslator](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-filterbox-translator.png "FilterboxTranslator")
+![FilterboxTranslator](https://rolandtoth.hu/pic/aos/aos-filterbox-translator.png "FilterboxTranslator")
 
 
 
@@ -491,19 +491,19 @@ However, you can navigate paginated tables using ctrl+right and ctrl+left hotkey
 
 *Screenshot of compact module list:*
 
-![CompactModuleList](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-compactmodulelist.png "CompactModuleList")
+![CompactModuleList](https://rolandtoth.hu/pic/aos/aos-compactmodulelist.png "CompactModuleList")
 
 *Filtering modules - "Site" and "Configure" tabs have matching items:*
 
-![ModuleFilter](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-modulefilter.png "ModuleFilter")
+![ModuleFilter](https://rolandtoth.hu/pic/aos/aos-modulefilter.png "ModuleFilter")
 
 *AdminDataTable filter using on single table:*
 
-![AdminDataTableSingle](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-dtfilter-permissions.png "AdminDataTableSingle")
+![AdminDataTableSingle](https://rolandtoth.hu/pic/aos/aos-dtfilter-permissions.png "AdminDataTableSingle")
 
 *AdminDataTable filter using on multiple tables (filtering tagged Fields, using keywords "body" AND "email":*
 
-![AdminDataTableMulti](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-dtfilter-fields.png "AdminDataTableMulti")
+![AdminDataTableMulti](https://rolandtoth.hu/pic/aos/aos-dtfilter-fields.png "AdminDataTableMulti")
 
 
 
@@ -539,7 +539,7 @@ Some of the pages under the "Admin" page may not work correctly.
 
 *Custom navigation items after item "Recent":*
 
-![NavItems](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-navitems.png "NavItems")
+![NavItems](https://rolandtoth.hu/pic/aos/aos-navitems.png "NavItems")
 
 **Submenus**
 
@@ -589,7 +589,7 @@ Tip: to use smaller thumbs, set "Use narrow pagelist rows" (RenoTweaks). The Def
 
 *Right-aligned pagelist thumbs (with narrow pagelist rows ON):*
 
-![PageListThumbs](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-pagelistthumbs.png "PageListThumbs")
+![PageListThumbs](https://rolandtoth.hu/pic/aos/aos-pagelistthumbs.png "PageListThumbs")
 
 
 
@@ -643,7 +643,7 @@ Using the following syntax - only "|date" is required, the date format is option
 
 **Empty values**
 
-To avoid empty values (eg. showing "images:" followed by no value) the module will add the "Ă" (slashed zero) character. This makes it easier to see that the field in question is empty ("images: Ă").
+To avoid empty values (eg. showing "images:" followed by no value) the module will add the "Ø" (slashed zero) character. This makes it easier to see that the field in question is empty ("images: Ø").
  
 ```
 ({date_created}|date:%Y/%m/%d)
@@ -653,16 +653,16 @@ If this tweak is disabled, the module will remove the markup tokens and date fil
  
 *Pagelist markup:*
 
-![PageListMarkup](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-pagelistmarkup.png "PageListMarkup")
+![PageListMarkup](https://rolandtoth.hu/pic/aos/aos-pagelistmarkup.png "PageListMarkup")
 
 
 *Pagelist unselect in action:*
 
-![PageListUnselect](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-pagelistunselect.png "PageListUnselect")
+![PageListUnselect](https://rolandtoth.hu/pic/aos/aos-pagelistunselect.png "PageListUnselect")
 
 *PageListTweaks:*
 
-![PageListTweaks](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-pagelisttweaks.png "PageListTweaks")
+![PageListTweaks](https://rolandtoth.hu/pic/aos/aos-pagelisttweaks.png "PageListTweaks")
 
 
 
@@ -674,7 +674,7 @@ When enabled, an "eye" icon will be added next to the page title that links to t
 
 *Page preview button after page title:*
 
-![PagePreviewBtn](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-pagepreviewbtn.png "PagePreviewBtn")
+![PagePreviewBtn](https://rolandtoth.hu/pic/aos/aos-pagepreviewbtn.png "PagePreviewBtn")
 
 
 
@@ -702,7 +702,7 @@ A few usability mods targetting the Reno admin theme.
 
 *Admin screenshot with sticky/compact header and various other RenoTweaks enabled:*
 
-![RenoTweaks](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-renotweaks.png "RenoTweaks")
+![RenoTweaks](https://rolandtoth.hu/pic/aos/aos-renotweaks.png "RenoTweaks")
 
 
 ### Tooltips
@@ -717,7 +717,7 @@ Hide field descriptions and notes to an icon and show them on hover in a tooltip
 
 *Description tooltip:*
 
-![Tooltips](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-tooltips.png "Tooltips")
+![Tooltips](https://rolandtoth.hu/pic/aos/aos-tooltips.png "Tooltips")
 
 
 ## Add custom CSS or JavaScript to the admin
@@ -727,7 +727,7 @@ The module will automatically load these files if they exist so you can add cust
 
 *Paths to custom assets:*
 
-![AssetPaths](https://github.com/rolandtoth/adminonsteroids/raw/master/img/aos-assetpaths.png "AssetPaths")
+![AssetPaths](https://rolandtoth.hu/pic/aos/aos-assetpaths.png "AssetPaths")
 
 ### Auto-loaded files
 
