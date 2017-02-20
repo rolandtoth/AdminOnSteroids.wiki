@@ -595,6 +595,7 @@ Tip: to use smaller thumbs, set "Use narrow pagelist rows" (RenoTweaks). The Def
 - **Always show pagelist actions**: show all (non-extra) pagelist items by default (non only on hover)
 - **Always show extra actions**: do not hide extra actions.
 - **Allow markup tokens for "List of fields to display"**: enables adding custom markup to pagelist fields displayed. See details below.
+- **Add counters to pagelist items**: adds counters (01-...) before pagelist items, making it easy to see the the ordinal number of a page. Counters are reset on each branch.
 
 ####Allow markup tokens for "List of fields to display"
 
