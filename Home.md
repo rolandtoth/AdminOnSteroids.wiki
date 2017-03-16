@@ -500,7 +500,7 @@ However, you can navigate paginated tables using ctrl+right and ctrl+left hotkey
 
 ### NavItems
 
-*Add pages to navigation*
+**Add pages to navigation**
 
 Enables adding pages and appending them in the sidebar (Reno theme) or the top navigaton (Default theme).
 Items will be appended to the "Pages" section.
@@ -600,7 +600,7 @@ Tip: to use smaller thumbs, set "Use narrow pagelist rows" (RenoTweaks). The Def
 - **Allow markup tokens for "List of fields to display"**: enables adding custom markup to pagelist fields displayed. See details below.
 - **Add counters to pagelist items**: adds counters (01-...) before pagelist items, making it easy to see the the ordinal number of a page. Counters are reset on each branch.
 
-####Allow markup tokens for "List of fields to display"
+#### Allow markup tokens for "List of fields to display"
 
 Go to "Admin -> Setup -> Templates -> Advanced (tab) -> List of fields to display in the admin Page List" to enter fields and markup tokens. Surround fields with "[tag][/tag]".
  
