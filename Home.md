@@ -189,6 +189,7 @@ You can select from these plugins to add to CKEditor enabled fields:
 - [Auto Link](http://ckeditor.com/addon/autolink)
 - [Auto Save](http://ckeditor.com/addon/autosave)
 - [CodeMirror](http://ckeditor.com/addon/codemirror) (available when viewing editor Source)
+- [Code Snippet](http://ckeditor.com/addon/codesnippet) (adds a toolbar button)
 - [Div](http://ckeditor.com/addon/div) (adds a toolbar button)
 - [Find](http://ckeditor.com/addon/find) (adds toolbar buttons)
 - [Justify](http://ckeditor.com/addon/justify) (adds text-align toolbar buttons)
