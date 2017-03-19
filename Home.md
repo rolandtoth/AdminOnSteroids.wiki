@@ -261,6 +261,8 @@ By default required fields can't be deselected but it can be enabled tweaking th
 When enabled, hovering on a field's label in the page edit screen will show the field's name in a toolip.
 Clicking on this tooltip will open the field edit page in a new window, modal or panel (depending on module settings).
 
+The submodule also adds a template edit button next to the "Template" select dropdown on the "Settings" tab of the page edit screen. This opens the template edit page in a modal but you can use middle-click to open in a new tab.
+
 When using the default theme, the template edit link appears on hovering the last breadcrumb element.
 
 **Template edit links in the main pagelist**
