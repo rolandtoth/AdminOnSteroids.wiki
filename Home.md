@@ -425,7 +425,11 @@ By default the left column is 67% wide and the right is 33%. If you need custom 
 
 Note: the "aos_column_break" field will not be removed on module uninstall. However, the field won't show up in the page edit page (only on the template field list). You can of course remove it manually if you wish.
 
-From v137 columns are resizable by dragging the resize handle between them. Column settings are remembered. This feature is not available inside tabs.
+**Resizable columns**
+
+From v137 columns are resizable by dragging the gutter between the columns. The splitter position is remembered on a per template basis. Double-click on the splitter to restore the default position (set at aos_column_break field's "Column Width" setting, or the module default value).
+
+This feature is not available inside tabs.
 
 **Columns inside tabs**
 
