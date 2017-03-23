@@ -427,7 +427,7 @@ Note: the "aos_column_break" field will not be removed on module uninstall. Howe
 
 **Resizable columns**
 
-From v137 columns are resizable by dragging the gutter between the columns. The splitter position is remembered per template and per user. Double-click on the splitter to restore the default position (set at aos_column_break field's "Column Width" setting, or the module default value).
+From v137 columns are resizable by dragging the gutter between the columns. The splitter position is remembered per template and per user. Double-click on the splitter to restore the default position (set at aos_column_break field's "Column Width" setting, or defaults to the module's default value).
 
 This feature is not available inside tabs.
 
