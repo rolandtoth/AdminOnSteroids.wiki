@@ -710,7 +710,7 @@ A few usability mods targetting the Reno admin theme.
 
 ### RestrictTreeDropdown
 
-*Hide tree dropdown by role*
+*Hide tree dropdown by role (merged from the module of Robin S)*
 
 Hides the "Tree" dropdown submenu from the main navigation. This menu currently may contain pages that are not editable for users with certain roles so here you can disable the whole submenu to avoid confusion. 
 
