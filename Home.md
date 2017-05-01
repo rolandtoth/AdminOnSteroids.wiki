@@ -40,6 +40,7 @@ Note: the module has to be saved first if you change this feature to take effect
   - [Misc](#misc)
   - [ModuleTweaks](#moduletweaks)
   - [NavItems](#navitems)
+  - [PageListIcons](#pagelisticons)
   - [PageListThumbs](#pagelistthumbs)
   - [PageListTweaks](#pagelisttweaks)
   - [PagePreviewBtn](#pagepreviewbtn)
@@ -405,6 +406,7 @@ Long-clicking on Edit or View links on the Page tree opens a modal to edit/view 
 - **Add toggle button to change case of Page title field**: adds a button to the right side of the title field which allows looping through cases of the text (original, sentence case, capitalize, uppercase, lowercase). Changing the default language title will change the main page title too.
 - **Add language switcher to the admin**: this tweak will add a dropdown to the main navigation that allows changing the admin language. Page names, the admin interface will be loaded in the selected language, and the page edit screen will also load the language in that language. The language switcher uses a cookie so the language will be remembered even though the user's profile is actually not saved. Note that in the Default theme it's added to the end of the top menu items while in Reno it's the first.
 - **Move empty trash confirmation checkbox above trash items**: moves the confirmation checkbox on the "Empty trash" page to the top, making it easier to check if there are many items in the trash.
+- **Force showing system templates**: if checked, system template will be shown by default in the templates list, "Templates" dropdown in the admin navigation and the "Edit field" page ("Actions tab"). On the templates list page if you disable "Show system templates" then system templates will not be shown until you navigate off that page (so you can temporarily disable the submodule).
 
 *Admin language switcher:*
 
