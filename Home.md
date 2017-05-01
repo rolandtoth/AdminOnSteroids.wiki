@@ -558,6 +558,27 @@ The start tag is `--` followed by the menu title, and optionally a link. Use `--
 The `!` character for setting access to superuser-only works here too. The only difference is that the asterisk character won't be added to the submenu title. In this case the entire submenu with its sub-items will be skipped for non-superusers.
 
 
+
+### PageListIcons
+
+*Add pagelist icons to the main pagelist.*
+
+This submodule allows setting icons for pagelist items. Can be used to replace a per-template icon setting (that is, control all in one place), or to set icons based on selectors (that couldn't be achieved using the built-in template icons).
+
+Icons can be added in a "fontawesome icon name: selector" format in a textarea (each line being one rule). You can use a page ID, a page template name or selector to target pages in the page tree.
+
+Examples:
+
+```
+cog: 2
+file-o: basic-page
+circle-thin: id=1025|1032
+exclamation-circle: template=project, project_images.count<=2
+```
+
+Note that the built-in template icon setting will overwrite icons you set here.
+
+
 ### PageListThumbs
 
 *Pagelist thumbnails*
