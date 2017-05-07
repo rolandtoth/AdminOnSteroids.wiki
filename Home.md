@@ -578,13 +578,11 @@ circle-thin: id=1025|1032
 exclamation-circle: template=project, project_images.count<=2
 ```
 
-Note that the built-in template icon setting will overwrite icons you set here.
+Items lower in the list will overwrite previous items if there's a conflict. Note that the built-in template icon setting will overwrite icons you set here.
 
 From v1.4.3 you can add additional class names to the icon to be able to format them with CSS. To do this, separate the font name with three underscores (iconname___classname1___classname2):
 
 ```
-// simply add file-o icon to pages with "template=basic-page"
-file-o: basic-page
 // add a "warning" class to page with id 1024
 file-o___warning: 1024
 ```
