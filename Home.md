@@ -587,6 +587,8 @@ From v1.4.3 you can add additional class names to the icon to be able to format 
 ```
 // add a "warning" class to page with id 1024
 file-o___warning: 1024
+// spinning cog icon for pages with "project" template
+cog___fa-spin: template=project
 ```
 
 Now in CSS (eg. /site/templates/admin/admin.css" that is automatically pulled by the module) you can set the icon color to red:
