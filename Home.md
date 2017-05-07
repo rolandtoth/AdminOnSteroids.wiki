@@ -580,6 +580,8 @@ exclamation-circle: template=project, project_images.count<=2
 
 Items lower in the list will overwrite previous items if there's a conflict. Note that the built-in template icon setting will overwrite icons you set here.
 
+### Additional class names
+
 From v1.4.3 you can add additional class names to the icon to be able to format them with CSS. To do this, separate the font name with three underscores (iconname___classname1___classname2):
 
 ```
