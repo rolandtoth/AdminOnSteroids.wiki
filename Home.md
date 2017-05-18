@@ -779,16 +779,17 @@ Hide field descriptions and notes to an icon and show them on hover in a tooltip
 
 ## Add custom CSS or JavaScript to the admin
 
-At the bottom of the module's settings page there is a section "Asset paths" where you can set a path for a custom admin CSS and admin JavaScript.
-The module will automatically load these files if they exist so you can add custom style or script to the admin.
+At the bottom of the module's settings page there is an "Asset paths" section where you can set a path for a custom admin CSS and JavaScript.
+
+Use the "Check" button to check if the asset URL you added is valid (available from v1.4.5). Absolute (fully qualified) and relative paths are also accepted. If the "Check" button is green the asset is accessible, red color means it's not (404).
 
 *Paths to custom assets:*
 
 ![AssetPaths](https://rolandtoth.hu/pic/aos/aos-assetpaths.png "AssetPaths")
 
-### Auto-loaded files
+### Auto-loaded files (unavailable from v1.4.5)
 
-There are special files which will be loaded by the module if they exist (no need to manually set their paths above):
+**(Up to version 1.4.4)** There are special files which will be loaded by the module if they exist (no need to manually set their paths above):
 
 - /site/templates/admin/**admin.css**: CSS file loaded for the entire admin
 - /site/templates/admin/**admin.js**: JavaScript file loaded for the entire admin
