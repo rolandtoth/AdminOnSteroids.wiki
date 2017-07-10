@@ -409,6 +409,7 @@ Long-clicking on Edit or View links on the Page tree opens a modal to edit/view 
 - **Force showing system templates**: if checked, system template will be shown by default in the templates list, "Templates" dropdown in the admin navigation and the "Edit field" page ("Actions tab"). On the templates list page if you disable "Show system templates" then system templates will not be shown until you navigate off that page (so you can temporarily disable the submodule).
 - **Add filter box to template icon picker**: adds a search-as-you-type input box to select template icon more easily. On Enter the first matching icon is selected. Tweak is based on Robin S's IconsFilter module (thanks!).
 - **Add new page: uncheck `Active?` for non-default language names**: the state of a page on non-default languages can be set to inactive here when adding a new page.
+- **Hide the `Add new` dropdown button from above the main pagelist**: check this to disable the "Add new" (bookmarks) dropdown button from above the main pagelist.
 
 *Admin language switcher:*
 
