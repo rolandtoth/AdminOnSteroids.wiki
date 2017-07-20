@@ -34,10 +34,11 @@ Note: the module has to be saved first if you change this feature to take effect
 
 ## Enable module
 
-Checkbox to toggle enable/disable state of the module.
+The top of the module's settings page contains a checkbox to toggle the module on/off. 
 
-There's another way to do this: there's a link in the bottom of the footer "AdminOnSteroids enabled" (on any admin page).
-Clicking on this link will also enable/disable the module (and reloads the current page). Available only for SuperUsers.
+When turned off, the module will be loaded but none of its submodules, and you can re-enable it later, keeping your custom settings.
+
+There's another way to do this: there's a link in the bottom of the footer "Enable/Disable AdminOnSteroids" (on any admin page). Clicking on this link will also enable/disable the module (and reloads the current page). Available only for SuperUsers.
 
 
 ## Submodules
