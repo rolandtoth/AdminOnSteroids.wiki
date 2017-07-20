@@ -1,7 +1,3 @@
-### General
-
-- [Documentation]()
-
 ### Submodules
 
 - [AdminTweaks](/rolandtoth/AdminOnSteroids/wiki#admintweaks)
