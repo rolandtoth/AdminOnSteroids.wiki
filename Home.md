@@ -574,7 +574,7 @@ file-o___warning: 1024
 cog___fa-spin: template=project
 ```
 
-Now in CSS (eg. /site/templates/admin/admin.css" that is automatically pulled by the module) you can set the icon color to red:
+Now in CSS you can set the icon color to red (see Assets Paths section below on how to add CSS to the admin):
 
 ```
 i.warning::before {
