@@ -1,5 +1,6 @@
 ### Submodules
 
+- [AddNewChildFirst](/rolandtoth/AdminOnSteroids/wiki#addnewchildfirst)
 - [AdminTweaks](/rolandtoth/AdminOnSteroids/wiki#admintweaks)
 - [AsmTweaks](/rolandtoth/AdminOnSteroids/wiki#asmtweaks)
 - [CKEaddons](/rolandtoth/AdminOnSteroids/wiki#ckeaddons)
