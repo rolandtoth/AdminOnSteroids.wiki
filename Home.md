@@ -791,4 +791,4 @@ The modules adds a few extra classes (user roles, edited page information, etc) 
 
 You can contribute to the module development by submitting PRs or reporting issues on GitHub or at the [ProcessWire forum topic](https://processwire.com/talk/topic/13389-adminonsteroids/).
 
-Source assets can be found in the "src" folder. Run `npm run watch` to watch the .scss and .js files in thi directory and compile and minify the files in it (thanks to jmartsch).
+Source assets can be found in the "src" folder. Run `npm run watch` to watch .scss and .js files in this directory and compile and minify the files in it (thanks to jmartsch).
