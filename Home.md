@@ -397,6 +397,7 @@ Long-clicking on Edit or View links on the Page tree opens a modal to edit/view 
 - **Add filter box to template icon picker**: adds a search-as-you-type input box to select template icon more easily. On Enter the first matching icon is selected. Tweak is based on Robin S's IconsFilter module (thanks!).
 - **Add new page: uncheck `Active?` for non-default language names**: the state of a page on non-default languages can be set to inactive here when adding a new page.
 - **Hide the `Add new` dropdown button from above the main pagelist**: check this to disable the "Add new" (bookmarks) dropdown button from above the main pagelist.
+- **Sticky CKEditor toolbar**: keep the CKEditor toolbar in the viewport on scroll to make it always available. Note that from version 1.5.4 this works only in modern browsers (see compability [http://caniuse.com/#feat=css-sticky](here))
 
 *Admin language switcher:*
 
@@ -510,6 +511,8 @@ Items will be appended to the "Pages" section.
 Clicking on a custom nav item will load a page list containing its children.
 There's an "Edit" icon to the right of the items that opens the page for editing.
 This is available only if the user has proper rights and for items selected from the tree.
+
+From version 1.5.4 it is possible to group pages under a submenu if you add supply a submenu name. If the name starts with "!" then it will be available for SuperUsers only.
 
 **Additional items**
 
@@ -721,7 +724,6 @@ A few usability mods targetting the Reno admin theme.
 
 - **Sticky header**: stick the header to the top of the browser window so it stays in place when scrolling down
 - **Compact sticky header**: hide the masthead to save vertical space. Search field and top naviation links are moved to the header, plus the main form tabs are set to fixed position (sticky). Available only if sticky header is on.
-- **Sticky CKEditor toolbar**: stick the CKEditor toolbar below the sticky header to make it always available. Currently works with only the first CKEditor on the page and is available only if sticky header is on. The toolbar is set to sticky only if the editor is focused. Clicking outside the editor or if the editor goes offscreen on page scroll will hide the toolbar.
 - **Use mini scrollbar for sidebar**: if enabled, the default browser scrollbar will be replaced with non-obtrusive scrollbar that is visible only on hovering the scroll area.
 - **Use mini scrollbar for main content**: same as above, for the main content area.
 - **Sticky sidebar**: stick the sidebar to the top to make it always visible
