@@ -597,7 +597,7 @@ i.warning::before {
 
 *Pagelist thumbnails*
 
-Add thumbnails to the main pagelist.
+Add thumbnails to the main pagelist. Clicking on the thumbnail goes directly to the edit page screen (instead expand/collapse).
 
 - **Style**: appearance of the thumbnail image (circle, square or default rectangle)
 - **Source**: list of "fieldname: selector" pairs to set which page field to use for the thumbnail and what condition has the page meet to show it. The first matching field-selector pair will be used. If there's no match, no thumbnail will be displayed. You can comment out items by adding "//" to the beginning of the lines, these will be skipped. If a multi-image field is supplied, its first image will be used.
@@ -619,7 +619,6 @@ Pages having no "hero_image" field or there's no image uploaded will show no thu
 
 **Settings**
 - *Align thumbs to right*: place thumbnails to the right of the pagelist
-- *Edit page on thumb click*: allows opening the page for editing instead toggling the open/close state of the item
 
 Tip: to use smaller thumbs, set "Use narrow pagelist rows" (RenoTweaks). The Default theme always gets the smaller thumb size (32px vs 48px).
 
