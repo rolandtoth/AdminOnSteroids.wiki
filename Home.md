@@ -641,9 +641,10 @@ Tip: to use smaller thumbs, set "Use narrow pagelist rows" (RenoTweaks). The Def
 - **Use middle mouse click/ctrl+click to View/Edit page**: if enabled, middle-mouse click on pagelist item name will open the corresponding page in a new tab (frontend). Holding down the ctrl key on middle-mouse click will open the page for editing (also in a new tab). Besides regular pagelists Lister items are also supported. Both actions fire only if the View or Edit links ar available on the item. Some browsers may ask for a permission to open a new tab.
 - **Make active pagelist items bold**: when a pagelist item is clicked (opened) then it becomes bold to make it move visible.
 - **Always show pagelist actions**: show all (non-extra) pagelist items by default (non only on hover)
-- **Always show extra actions**: do not hide extra actions.
+- **Always show extra actions**: do not hide extra actions - note that extra icons will appear only after the first mouse hover on the pagelist row
 - **Allow markup tokens for "List of fields to display"**: enables adding custom markup to pagelist fields displayed. See details below.
 - **Add counters to pagelist items**: adds counters (01-...) before pagelist items, making it easy to see the the ordinal number of a page. Counters are reset on each branch.
+- **Add Trash action also for non-SuperUsers**: by default the Trash button is not available for non-SuperUsers but can be enabled here
 
 #### Allow markup tokens for "List of fields to display"
 
