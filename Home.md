@@ -232,6 +232,8 @@ Keywords you can use:
 
 Additionally, you can set other keywords, they will be applied for the field (eg. "stylesSet").
 
+You can use ";" character to comment out items. Empty values will be skipped.
+
 Example:
 
 ```ini
