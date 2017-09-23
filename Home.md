@@ -220,6 +220,18 @@ Here you can restrict the submodule to selected fields only.
 
 You can set toolbar buttons and other settings globally or per field and/or user properties (specify in INI format).
 
+Keywords you can use:
+
+- toolbar: overwrite toolbar buttons to include only ones specified here
+- toolbar++: add these toolbar buttons to the existing ones
+- toolbar--: remove these buttons
+- removePlugins: CKEditor plugins to disable. Use this to remove buttons that may be added by plugins.
+- formatTags: HTML tags to be included in the "Format" dropdown
+- field: field name to match, customization will be applied only if the current field matches
+- stop: by default all ini sections will be parsed. If "stop" is found, parsing will stop
+
+Additionally, you can set other keywords, they will be applied for the field (eg. "stylesSet").
+
 Example:
 
 ```ini
