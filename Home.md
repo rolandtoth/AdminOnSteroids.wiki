@@ -216,8 +216,34 @@ Note that the setting "Enabled fields" has no effect on the skin.
 By default all CKEditor fields will load the plugins you enable.
 Here you can restrict the submodule to selected fields only.
 
-**Custom config and style**
+**CKEditor customization**
 
+You can set toolbar buttons and other settings globally or per field and/or user properties (specify in INI format).
+
+Example:
+
+```ini
+; for every user who is not SuperUser and with email ending with "@gmail.com"
+; only if the CKEditor field name is "body"
+; set toolbar buttons: Styles, Format, Bold, Italic, Undo, Redo
+; remove CKEditor plugins "div" and "justify"
+; allow only "h2", "h3", "p" tags in the Format dropdown
+[roles!=superuser, email$=@gmail.com]
+field = body
+toolbar = Styles, Format, Bold, Italic, Undo, Redo
+removePlugins = div, justify
+formatTags = h2, h3, p
+
+; for users with role "editor" remove toolbar button "Italic"
+[roles=editor]
+toolbar-- = Italic
+
+; for user named "matt" add toolbar button "Undo" and "Redo"
+[name=matt]
+toolbar++ = Undo, Redo
+```
+
+**Custom config and style**
 
 You can set custom path to CSS and JavaScript files in the "Asset paths" section in the module (at bottom of the page).
 Paths should be relative to the site root, eg.
