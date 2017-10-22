@@ -252,7 +252,7 @@ Here you can "global" field overrides specified in INI format. Unlike the built-
 ```ini
 [hide "seo_name" field if page parent template is "clients"]
 is_page = "parent.template=clients"
-is_fieldname = "seo_name"
+is_field = "name=seo_name"
 collapsed = 4
 ```
 
@@ -280,7 +280,7 @@ Example:
 ; allow only "h2", "h3", "p" tags in the Format dropdown
 [CKEditor customizations for non-superusers]
 is_user = "roles!=superuser, email$=@gmail.com"
-is_fieldname = "body"
+is_field = "name=body"
 toolbar = "Styles, Format, Bold, Italic, Undo, Redo"
 removePlugins = "div, justify"
 formatTags = "h2, h3, p"
