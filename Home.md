@@ -216,47 +216,6 @@ Note that the setting "Enabled fields" has no effect on the skin.
 By default all CKEditor fields will load the plugins you enable.
 Here you can restrict the submodule to selected fields only.
 
-**CKEditor customization**
-
-You can set toolbar buttons and other settings globally or per field and/or user properties (specify in INI format).
-
-Keywords you can use:
-
-- toolbar: overwrite toolbar buttons to include only ones specified here
-- toolbar++: add these toolbar buttons to the existing ones
-- toolbar--: remove buttons specified here
-- removePlugins: CKEditor plugins to disable. Use this to remove buttons that may be added by AdminOnSteroids CKE plugins.
-- formatTags: HTML tags to be included in the "Format" dropdown
-- field: field name to match, customization will be applied only if the current field matches
-- stop: by default all ini sections will be parsed. If "stop" is found, parsing will stop
-
-Additionally, you can set other keywords, they will be applied for the field (eg. "stylesSet").
-
-You can use ";" character to comment out items. Empty values will be skipped.
-
-Example:
-
-```ini
-; for every user who is not SuperUser and with email ending with "@gmail.com"
-; only if the CKEditor field name is "body"
-; set toolbar buttons: Styles, Format, Bold, Italic, Undo, Redo
-; remove CKEditor plugins "div" and "justify"
-; allow only "h2", "h3", "p" tags in the Format dropdown
-[roles!=superuser, email$=@gmail.com]
-field = body
-toolbar = Styles, Format, Bold, Italic, Undo, Redo
-removePlugins = div, justify
-formatTags = h2, h3, p
-
-; for users with role "editor" remove toolbar button "Italic"
-[roles=editor]
-toolbar-- = Italic
-
-; for user named "matt" add toolbar button "Undo" and "Redo"
-[name=matt]
-toolbar++ = Undo, Redo
-```
-
 **Custom config and style**
 
 You can set custom path to CSS and JavaScript files in the "Asset paths" section in the module (at bottom of the page).
@@ -281,6 +240,58 @@ Once checked, a radio button can't be cleared. This submodule removes this limit
 
 By default required fields can't be deselected but it can be enabled tweaking the submodule's settings.
 
+
+### FieldOverrides
+
+*global field overrides*
+
+Here you can "global" field overrides specified in INI format. Unlike the built-in feature it is possible to limit to certain pages or users, using selectors. This submodule can also be used to modify CKEditor toolbar or other settings with using special keywords (see below).
+
+### Override field properties
+
+```ini
+[hide "seo_name" field if page parent template is "clients"]
+is_page = "parent.template=clients"
+is_fieldname = "seo_name"
+collapsed = 4
+
+### CKEditor customizations
+
+These keywords can be used to modify CKEditor toolbar, plugins or formatTags:
+
+- toolbar: overwrite toolbar buttons to include only ones specified here
+- toolbar++: add these toolbar buttons to the existing ones
+- toolbar--: remove buttons specified here
+- removePlugins: CKEditor plugins to disable. Use this to remove buttons that may be added by AdminOnSteroids CKE plugins.
+- formatTags: HTML tags to be included in the "Format" dropdown
+- field: field name to match, customization will be applied only if the current field matches
+- stop: by default all ini sections will be parsed. If "stop" is found, parsing will stop
+
+You can use ";" character to comment out items. Empty values will be skipped.
+
+Example:
+
+```ini
+; for every user who is not SuperUser and with email ending with "@gmail.com"
+; only if the CKEditor field name is "body"
+; set toolbar buttons: Styles, Format, Bold, Italic, Undo, Redo
+; remove CKEditor plugins "div" and "justify"
+; allow only "h2", "h3", "p" tags in the Format dropdown
+[CKEditor customizations for non-superusers]
+is_user = "roles!=superuser, email$=@gmail.com"
+is_fieldname = "body"
+toolbar = "Styles, Format, Bold, Italic, Undo, Redo"
+removePlugins = "div, justify"
+formatTags = "h2, h3, p"
+
+[Remove CKEditor toolbar button "Italic" for editors]
+is_user = "roles=editor"
+toolbar-- = "Italic"
+
+[Add undo-redo for user "matt"]
+is_user = "name=matt"
+toolbar++ = "Undo, Redo"
+```
 
 
 ### FieldAndTemplateEditLinks
