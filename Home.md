@@ -243,7 +243,7 @@ By default required fields can't be deselected but it can be enabled tweaking th
 
 ### FieldOverrides
 
-*global field overrides*
+*Global field overrides*
 
 Here you can "global" field overrides specified in INI format. Unlike the built-in feature it is possible to limit to certain pages or users, using selectors. This submodule can also be used to modify CKEditor toolbar or other settings with using special keywords (see below).
 
@@ -254,6 +254,7 @@ Here you can "global" field overrides specified in INI format. Unlike the built-
 is_page = "parent.template=clients"
 is_fieldname = "seo_name"
 collapsed = 4
+```
 
 ### CKEditor customizations
 
