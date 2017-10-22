@@ -6,7 +6,7 @@
 - [CKEaddons](/rolandtoth/AdminOnSteroids/wiki#ckeaddons)
 - [DeselectRadios](/rolandtoth/AdminOnSteroids/wiki#deselectradios)
 - [FieldAndTemplateEditLinks](/rolandtoth/AdminOnSteroids/wiki#fieldandtemplateeditlinks)
-- [FieldOverrides(/rolandtoth/AdminOnSteroids/wiki#fieldoverrides)
+- [FieldOverrides](/rolandtoth/AdminOnSteroids/wiki#fieldoverrides)
 - [FileFieldTweaks](/rolandtoth/AdminOnSteroids/wiki#filefieldtweaks)
 - [FocusInputOnLangTabSwitch](/rolandtoth/AdminOnSteroids/wiki#focusinputonlangtabswitch)
 - [Hotkeys](/rolandtoth/AdminOnSteroids/wiki#hotkeys)
