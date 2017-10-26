@@ -142,7 +142,6 @@ A few usability mods targetting the default admin theme.
 
 - **Make header sticky**: stick the header to the top of the browser window so it stays in place when scrolling down
 - **Set wider main content**: sets the max-width of the main content from 1200px to 1600px
-- **Show pagelist actions on full row hover**: makes pagelist actions visible on hovering anywhere in the pagelist, not only on the page title
 - **Align top menu to the left**: aligns the top menu to the left, next to the logo. This way it's easier to reach, especially on wide screens (idea by Robin S)
 
 
@@ -696,6 +695,7 @@ Tip: to use smaller thumbs, set "Use narrow pagelist rows" (RenoTweaks). The Def
 - **Always show extra actions**: do not hide extra actions - note that extra icons will appear only after the first mouse hover on the pagelist row
 - **Allow markup tokens for "List of fields to display"**: enables adding custom markup to pagelist fields displayed. See details below.
 - **Add counters to pagelist items**: adds counters (01-...) before pagelist items, making it easy to see the the ordinal number of a page. Counters are reset on each branch.
+- **Show pagelist actions on full row hover**: makes pagelist actions visible on hovering anywhere in the pagelist, not only on the page title
 - **Add Trash action also for non-SuperUsers**: by default the Trash button is not available for non-SuperUsers but can be enabled here
 
 #### Allow markup tokens for "List of fields to display"
