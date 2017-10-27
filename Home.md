@@ -261,6 +261,8 @@ Modifiers control the scope of the override, eg. to affect only pages with a giv
 - **is_page**: page ID or a selector to restrict field overrides to the matching pages
 - **is_field**: field name or a selector to restrict overrides to the matching fields
 - **is_user**: role name or selector to restrict overrides to the matching users
+- **is_enabled**: if set to 0, the current ini section will be skipped. 
+- **stop**: by default all ini sections will be parsed. If "stop" is found, parsing will stop
 
 *Examples*
 
@@ -271,14 +273,7 @@ is_field = "name=seo_name"
 collapsed = 4
 ```
 
-#### Special keys
-
-- **is_enabled**: if set to 0, the current ini section will be skipped. 
-- **stop**: by default all ini sections will be parsed. If "stop" is found, parsing will stop
-
 ### Special keys
-
-These keys can be used to modify CKEditor toolbar or us
 
 - **toolbar_add**: add these toolbar buttons to the existing ones (CKEditor)
 - **toolbar_remove**: remove buttons specified here (CKEditor)
@@ -294,6 +289,15 @@ In case you need to override a field property only for one language (eg. set new
 is_field = "excerpt"
 description_lang_de = "Kurze Einführung geht hier"
 ```
+
+#### Load configuration from file (INI or PHP format)
+
+In the "Asset Paths" section of the module you can set a file to load if you prefer file-based configuration instead writing code to the admin. It's also possible to load a PHP file instead where you can have more control over the output. Note that if you load a PHP file, the "Check" button in the Asset Paths section may fail as ProcessWire restricts loading PHP files from certain subdirectories.
+
+**PHP configuration example**
+
+(in progress)
+
 
 Examples for CKEditor overrides:
 
@@ -319,7 +323,6 @@ is_user = "name=matt"
 toolbar_add = "Undo, Redo"
 ```
 
-#### 
 
 
 ### FieldAndTemplateEditLinks
