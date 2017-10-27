@@ -822,15 +822,19 @@ Hide field descriptions and notes to an icon and show them on hover in a tooltip
 ![Tooltips](https://rolandtoth.hu/pic/aos/aos-tooltips.png "Tooltips")
 
 
-## Add custom CSS or JavaScript to the admin
+## Add CSS/JavaScript to the admin or change the main logo
 
-At the bottom of the module's settings page there is an "Asset paths" section where you can set a path for a custom admin CSS and JavaScript.
+At the bottom of the module's settings page there is an "Asset paths" section where you can set a path for a custom admin CSS and JavaScript, and you can set a path to an image file to replace the ProcessWire logo in the header (that is, re-brand the admin).
 
 Use the "Check" button to check if the asset URL you added is valid (available from v1.4.5). Absolute (fully qualified) and relative paths are also accepted. If the "Check" button is green the asset is accessible, red color means it's not (404).
 
 *Paths to custom assets:*
 
 ![AssetPaths](https://rolandtoth.hu/pic/aos/aos-assetpaths.png "AssetPaths")
+
+### Branding logo
+
+If you would like to change the ProcessWire logo in the header, specify a path to a custom logo here. Path needs to be relative to the site root (eg. `/site/templates/images/my-logo.png`). Use a logo with landscape orientation. The image will be displayed at most about 150px width and 40px height, according to the admin theme used. Note that using the Reno theme and setting "Compact header" will hide the header entirely thus the logo will not be visible.
 
 ### Auto-loaded files (unavailable from v1.4.5)
 
