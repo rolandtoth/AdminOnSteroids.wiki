@@ -244,9 +244,25 @@ By default required fields can't be deselected but it can be enabled tweaking th
 
 *Global field overrides*
 
-Here you can "global" field overrides specified in INI format. Unlike the built-in feature it is possible to limit to certain pages or users, using selectors. This submodule can also be used to modify CKEditor toolbar or other settings with using special keywords (see below).
+Here you can override field settings, specified in INI format (or optionally using PHP arrays, see later). Unlike the built-in feature it is possible to limit to certain pages or users, using selectors. This submodule can also be used to modify CKEditor toolbar or other settings with using special keywords (see below).
 
-### Override field properties
+### Syntax
+
+The name of the sections (the text in square brackets) are only used as a description (or comment). Below that you can set key-value pairs, of which the key is usually a field property or a modifier (see later), the value is the value you would like to set. For the value, always use double quotes to avoid syntax errors.
+
+Every key that is not recognized as a modifier or a special key (see below) will be used to set a field property.
+
+To disable keys comment out lines using the `;` character. Optionally you can use the `is_enabled` special key to entirely disable a section (see below).
+
+#### Modifiers
+
+Modifiers control the scope of the override, eg. to affect only pages with a given template or restrict to a user role.
+
+- **is_page**: page ID or a selector to restrict field overrides to the matching pages
+- **is_field**: field name or a selector to restrict overrides to the matching fields
+- **is_user**: role name or selector to restrict overrides to the matching users
+
+*Examples*
 
 ```ini
 [hide "seo_name" field if page parent template is "clients"]
@@ -255,21 +271,31 @@ is_field = "name=seo_name"
 collapsed = 4
 ```
 
-### CKEditor customizations
+#### Special keys
 
-These keywords can be used to modify CKEditor toolbar, plugins or formatTags:
+- **is_enabled**: if set to 0, the current ini section will be skipped. 
+- **stop**: by default all ini sections will be parsed. If "stop" is found, parsing will stop
 
-- toolbar: overwrite toolbar buttons to include only ones specified here
-- toolbar++: add these toolbar buttons to the existing ones
-- toolbar--: remove buttons specified here
-- removePlugins: CKEditor plugins to disable. Use this to remove buttons that may be added by AdminOnSteroids CKE plugins.
-- formatTags: HTML tags to be included in the "Format" dropdown
-- field: field name to match, customization will be applied only if the current field matches
-- stop: by default all ini sections will be parsed. If "stop" is found, parsing will stop
+### Special keys
 
-You can use ";" character to comment out items. Empty values will be skipped.
+These keys can be used to modify CKEditor toolbar or us
 
-Example:
+- **toolbar_add**: add these toolbar buttons to the existing ones (CKEditor)
+- **toolbar_remove**: remove buttons specified here (CKEditor)
+- **formatTags_add**: append the format tags to the existing ones (CKEditor)
+- **formatTags_remove": remove format tags listed here (CKEditor)
+
+#### Setting values for a specific language only
+
+In case you need to override a field property only for one language (eg. set new German description only), use `fieldname_lang_{LANGUAGE_NAME}`. In the example mentioned before it would look like this:
+
+```ini
+[Set new German description for the "excerpt" field]
+is_field = "excerpt"
+description_lang_de = "Kurze Einführung geht hier"
+```
+
+Examples for CKEditor overrides:
 
 ```ini
 ; for every user who is not SuperUser and with email ending with "@gmail.com"
@@ -286,12 +312,14 @@ formatTags = "h2, h3, p"
 
 [Remove CKEditor toolbar button "Italic" for editors]
 is_user = "roles=editor"
-toolbar-- = "Italic"
+toolbar_remove = "Italic"
 
 [Add undo-redo for user "matt"]
 is_user = "name=matt"
-toolbar++ = "Undo, Redo"
+toolbar_add = "Undo, Redo"
 ```
+
+#### 
 
 
 ### FieldAndTemplateEditLinks
