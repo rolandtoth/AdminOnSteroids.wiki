@@ -1,15 +1,12 @@
-## Install
+## Install & uninstall
 
 1. Install the module as usual (see help [here](http://modules.processwire.com/install-uninstall/)).
 
 1. Enable or disable submodules and tweak their settings.
 
+To uninstall, follow the instructions on the link above.
 
-## Uninstall
-
-Follow the uninstall instructions on the link above.
-
-**Restore settings on next install**
+### Restore settings on next install
 
 Check this checkbox at the bottom of the module to create a file "settings.php" in the module's directory on uninstall containing module data. This file will be imported on next install so you can continue where you have left off.
 
