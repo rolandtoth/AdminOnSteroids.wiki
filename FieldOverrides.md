@@ -41,7 +41,7 @@ collapsed = 4
 In case you need to override a field property only for one language (eg. set new German description only), use `fieldname_lang_{LANGUAGE_NAME}`. In the example mentioned before it would look like this:
 
 ```ini
-[Set new German description for the "excerpt" field]
+[Set new German description for the excerpt field]
 ?field = "excerpt"
 description_lang_de = "Kurze Einführung geht hier"
 ```
@@ -59,17 +59,15 @@ When using a PHP file you will need to populate an array called `$fieldverrides`
 
 $fieldoverrides = array();
 
-// for non-superusers hide the "body" field when editing page with ID 1026
-$fieldoverrides[] = array(
+$fieldoverrides['hide the "body" field when editing page with ID 1026 for superusers'] = array(
     "?user"     => "roles=superuser",
     "?page"     => "id=1026",
     "?field"    => "body",
     "collapsed" => 4
 );
 
-// for non-superusers set image fields' icon to "folder-o"
 if (!wire('user')->hasRole('superuser')) {
-    $fieldoverrides[] = array(
+    $fieldoverrides['for non-superusers set image fields\' icon to "folder-o"'] = array(
         "?field" => "type=FieldtypeImage|FieldtypeImage|FieldtypeCroppableImage3",
         "icon"   => "folder-o"
     );
