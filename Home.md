@@ -15,21 +15,7 @@ Additionally you can copy this file to other ProcessWire installations to use th
 Note: the module has to be saved first if you change this feature to take effect. The file also needs to be writable.
 
 
-## Table of Contents
-
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-
-- [Enable module](#enable-module)
-- [Submodules](#submodules)
-- [Add custom CSS or JavaScript to the admin](#add-custom-css-or-javascript-to-the-admin)
-- [Extra classes added to "body" tag](#extra-classes-added-to-body-tag)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-
-## Enable module
+## Enabling the module
 
 The top of the module's settings page contains a checkbox to toggle the module on/off. 
 
