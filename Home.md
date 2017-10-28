@@ -252,24 +252,24 @@ The name of the sections (the text in square brackets) are only used as a descri
 
 Every key that is not recognized as a modifier or a special key (see below) will be used to set a field property.
 
-To disable keys comment out lines using the `;` character. Optionally you can use the `is_enabled` special key to entirely disable a section (see below).
+To disable keys comment out lines using the `;` character. Optionally you can use the `?enabled` special key to entirely disable a section (see below).
 
 #### Modifiers
 
 Modifiers control the scope of the override, eg. to affect only pages with a given template or restrict to a user role.
 
-- **is_page**: page ID or a selector to restrict field overrides to the matching pages
-- **is_field**: field name or a selector to restrict overrides to the matching fields
-- **is_user**: role name or selector to restrict overrides to the matching users
-- **is_enabled**: if set to 0, the current ini section will be skipped. 
+- **?page**: page ID or a selector to restrict field overrides to the matching pages
+- **?field**: field name or a selector to restrict overrides to the matching fields
+- **?user**: role name or selector to restrict overrides to the matching users
+- **?enabled**: if set to 0, the current ini section will be skipped. 
 - **stop**: by default all ini sections will be parsed. If "stop" is found, parsing will stop
 
 *Examples*
 
 ```ini
 [hide "seo_name" field if page parent template is "clients"]
-is_page = "parent.template=clients"
-is_field = "name=seo_name"
+?page = "parent.template=clients"
+?field = "name=seo_name"
 collapsed = 4
 ```
 
@@ -286,7 +286,7 @@ In case you need to override a field property only for one language (eg. set new
 
 ```ini
 [Set new German description for the "excerpt" field]
-is_field = "excerpt"
+?field = "excerpt"
 description_lang_de = "Kurze Einführung geht hier"
 ```
 
@@ -296,7 +296,29 @@ In the "Asset Paths" section of the module you can set a file to load if you pre
 
 **PHP configuration example**
 
-(in progress)
+When using a PHP file you will need to populate an array called `$fieldverrides`:
+
+```php
+<?php namespace ProcessWire;
+
+$fieldoverrides = array();
+
+$fieldoverrides[] = array(
+		"?enabled" => 1,
+		"?user" => "roles!=superuser",
+		"?page" => "id=1026",
+		"?field" => "mv",
+		"collapsed" => 4
+	);
+
+
+if(!wire('user')->hasRole('superuser')) {
+	$fieldoverrides[] =	array(
+			"?field" => "type=FieldtypeImage|FieldtypeImage|FieldtypeCroppableImage3",
+			"?page" => "folder-o"
+		);
+}
+```
 
 
 Examples for CKEditor overrides:
@@ -308,18 +330,18 @@ Examples for CKEditor overrides:
 ; remove CKEditor plugins "div" and "justify"
 ; allow only "h2", "h3", "p" tags in the Format dropdown
 [CKEditor customizations for non-superusers]
-is_user = "roles!=superuser, email$=@gmail.com"
-is_field = "name=body"
+?user = "roles!=superuser, email$=@gmail.com"
+?field = "name=body"
 toolbar = "Styles, Format, Bold, Italic, Undo, Redo"
 removePlugins = "div, justify"
 formatTags = "h2, h3, p"
 
 [Remove CKEditor toolbar button "Italic" for editors]
-is_user = "roles=editor"
+?user = "roles=editor"
 toolbar_remove = "Italic"
 
 [Add undo-redo for user "matt"]
-is_user = "name=matt"
+?user = "name=matt"
 toolbar_add = "Undo, Redo"
 ```
 
