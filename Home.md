@@ -311,7 +311,6 @@ $fieldoverrides[] = array(
 		"collapsed" => 4
 	);
 
-
 if(!wire('user')->hasRole('superuser')) {
 	$fieldoverrides[] =	array(
 			"?field" => "type=FieldtypeImage|FieldtypeImage|FieldtypeCroppableImage3",
