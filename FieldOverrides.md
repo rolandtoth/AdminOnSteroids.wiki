@@ -23,9 +23,9 @@ Modifiers control the scope of the override, eg. to affect only pages with a giv
 *Examples*
 
 ```ini
-[hide "seo_name" field if page parent template is "clients"]
+[hide "seo_keywords" field if page parent template is "clients"]
 ?page = "parent.template=clients"
-?field = "name=seo_name"
+?field = "name=seo_keywords"
 collapsed = 4
 ```
 
