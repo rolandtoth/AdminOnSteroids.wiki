@@ -303,19 +303,20 @@ When using a PHP file you will need to populate an array called `$fieldverrides`
 
 $fieldoverrides = array();
 
+// for non-superusers hide the "body" field when editing page with ID 1026
 $fieldoverrides[] = array(
-		"?enabled" => 1,
-		"?user" => "roles!=superuser",
-		"?page" => "id=1026",
-		"?field" => "mv",
-		"collapsed" => 4
-	);
+    "?user"     => "roles=superuser",
+    "?page"     => "id=1026",
+    "?field"    => "body",
+    "collapsed" => 4
+);
 
-if(!wire('user')->hasRole('superuser')) {
-	$fieldoverrides[] =	array(
-			"?field" => "type=FieldtypeImage|FieldtypeImage|FieldtypeCroppableImage3",
-			"?page" => "folder-o"
-		);
+// for non-superusers set image fields' icon to "folder-o"
+if (!wire('user')->hasRole('superuser')) {
+    $fieldoverrides[] = array(
+        "?field" => "type=FieldtypeImage|FieldtypeImage|FieldtypeCroppableImage3",
+        "icon"   => "folder-o"
+    );
 }
 ```
 
