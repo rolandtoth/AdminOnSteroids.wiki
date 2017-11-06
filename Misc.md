@@ -20,6 +20,7 @@
 - **Add new page: uncheck `Active?` for non-default language names**: the state of a page on non-default languages can be set to inactive here when adding a new page.
 - **Hide the `Add new` dropdown button from above the main pagelist**: check this to disable the "Add new" (bookmarks) dropdown button from above the main pagelist.
 - **Sticky CKEditor toolbar**: keep the CKEditor toolbar in the viewport on scroll to make it always available. Note that from version 1.5.4 this works only in modern browsers (see compability [http://caniuse.com/#feat=css-sticky](here))
+- **themeConfigLinks**: adds links to set admin theme settings on the Profile page (SuperUser only)
 
 *Admin language switcher:*
 
