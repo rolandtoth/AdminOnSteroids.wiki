@@ -21,6 +21,8 @@
 - **Hide the `Add new` dropdown button from above the main pagelist**: check this to disable the "Add new" (bookmarks) dropdown button from above the main pagelist.
 - **Sticky CKEditor toolbar**: keep the CKEditor toolbar in the viewport on scroll to make it always available. Note that from version 1.5.4 this works only in modern browsers (see compability [http://caniuse.com/#feat=css-sticky](here))
 - **themeConfigLinks**: adds links to set admin theme settings on the Profile page (SuperUser only)
+- **Add links to edit previous and next pages**: adds "<" and ">" links next to the page title where you can navigate to edit the previous or next page (under the same parent)
+- **Expand Helpers field on Logs page and use radio buttons for log actions**: if checked, the Helpers will be expanded by default and the action select box will be replaced by radio buttons
 
 *Admin language switcher:*
 
