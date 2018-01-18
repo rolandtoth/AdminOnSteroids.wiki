@@ -79,7 +79,7 @@ However, you can navigate paginated tables using ctrl+right and ctrl+left hotkey
 
 *Extra Check All/Remove all button on confirmation page:*
 
-![RemoveAllFields](https://rolandtoth.hu/pic/aos/aos-remove-all-fields.png "RemoveAllFields"
+![RemoveAllFields](https://rolandtoth.hu/pic/aos/aos-remove-all-fields.png "RemoveAllFields")
 
 *Centered login page:*
 
