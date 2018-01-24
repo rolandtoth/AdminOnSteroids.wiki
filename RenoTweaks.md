@@ -12,7 +12,6 @@ A few usability mods targetting the Reno admin theme.
 - **Inline sidebar items instead of stacking**: check this if you would like sidebar items to appear next to each other and not in full row. This results in a much lower sidebar if you have many items in it.
 - **Single click sidebar headers**: by default the sidebar header links need double-click to open the corresponding menu page because single click is used by the accordion. This tweak will remove this limitation. It's available only if "Always show sidebar items" tweak is on.
 - **Always show search field**: make the search field always available
-- **Place header button next to the main title**: moves the top (cloned) main button next to the title to make it easier to reach
 - **Hide sidebar quick links (flash icons)**: this will hide the quicklink icons from the sidebar. Use this if you don't use this feature and/or you would like to make easier to click on submenu items
 - **Use narrow pagelist rows**: reduce the space between the main pagelist rows to save space
 - **Move notice close buttons to the left**: put the close button of the notice message to the left for easier access
