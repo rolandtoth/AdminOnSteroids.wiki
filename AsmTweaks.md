@@ -14,9 +14,9 @@
 
 - **Add search box to asmSelect**: improves asmSelect fields' usability by adding converting them to a searchable input control using [Select2.js](https://select2.org/) library. If you need to disable this feature programmatically for a field add `data-no-asm-searchbox` attribute to the field in question (eg. in modules or hooks).
 
--- **Keep list open after select**: do not close the options menu after selecting an item
+- - **Keep list open after select**: do not close the options menu after selecting an item
 
--- **Keep search term after select**: if asmSelect search box tweak is enabled this setting controls whether the typed search term should be kept after pressing Enter. If checked you can continue search where you were left off, which can be handy eg. if you prefix your field names.
+- - **Keep search term after select**: if asmSelect search box tweak is enabled this setting controls whether the typed search term should be kept after pressing Enter. If checked you can continue search where you were left off, which can be handy eg. if you prefix your field names.
 
 *asmSelect field after enabling AsmTweaks:*
 
