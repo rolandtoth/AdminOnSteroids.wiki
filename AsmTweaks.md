@@ -18,11 +18,11 @@
 
   - **Keep search term after select**: if asmSelect search box tweak is enabled this setting controls whether the typed search term should be kept after pressing Enter. If checked you can continue search where you were left off, which can be handy eg. if you prefix your field names. Works only if _Keep list open after select_ is unchecked.
 
-*asmSelect with search box enabled:*
+*asmSelect with search box:*
 
 ![asmSelect Search box](https://rolandtoth.hu/pic/aos/aos-asmselectbox.png "asmSelect Search box")
 
-*asmSelect field after enabling AsmTweaks:*
+*asmSelect with a few AsmTweaks enabled:*
 
 ![AsmTweaks](https://rolandtoth.hu/pic/aos/aos-asmtweaks.png "AsmTweaks")
 
