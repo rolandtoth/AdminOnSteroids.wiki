@@ -25,7 +25,7 @@
 - **Expand Helpers field on Logs page and use radio buttons for log actions**: if checked, the Helpers will be expanded by default and the action select box will be replaced by radio buttons
 - **Place header button next to the main title**: moves the top (cloned) main button next to the title to make it easier to reach
 - **Add input mask to Input fields (JavaScript only)**: adds a new "Input mask" textarea to each InputfieldText field's "Input" tab where you can enter [Cleave.js](https://github.com/nosir/cleave.js) options. Works with multilanguage setups too. Please see the examples below for the required syntax. Note: to use for phone numbers you will need to load the phone library (see below).
-  - **Load phone country library for input mask**: check this if you would like to add phone input masks. This library contains all the available countries so load it only if needed (~250 Kb).
+  - **Load phone country library for input mask**: check this if you would like to add phone input masks. Contains all the available countries so load it only when needed (~250 Kb).
 
 *Example input mask:
 
