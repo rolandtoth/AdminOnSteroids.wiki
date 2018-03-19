@@ -23,6 +23,7 @@ You can select from these plugins to add to CKEditor enabled fields:
 - [Media (oEmbed)](http://ckeditor.com/addon/oembed) (adds a toolbar button)
 - [Show Blocks](http://ckeditor.com/addon/showblocks) (adds a toolbar button)
 - [Token](https://github.com/rael9/token-replacement-ckeditor-plugin) (adds a toolbar button)
+- [WordCount](https://ckeditor.com/cke4/addon/wordcount)
 
 If a plugin adds toolbar items then they will be added to the beginning of the toolbar.
 The asmField order determines the order of the toolbar buttons.
