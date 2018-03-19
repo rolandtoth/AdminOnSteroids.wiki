@@ -14,6 +14,8 @@ You can select from these plugins to add to CKEditor enabled fields:
 - [Justify](http://ckeditor.com/addon/justify) (adds text-align toolbar buttons)
 - [Keep TextSelection](http://ckeditor.com/addon/textselection) - thanks **Robin S**!
 - [Keystrokes](https://processwire.com/talk/topic/12768-anyone-successfully-added-ckeditor-shortcut-keys/?do=findComment&comment=116190)
+- [Link Files](https://github.com/Toutouwai/CkeLinkFiles) (adds a toolbar button)
+- [Link Hover](https://github.com/Toutouwai/linkhover)
 - [Magic Line](http://ckeditor.com/addon/magicline)
 - [Maximize](http://ckeditor.com/addon/maximize) (unavailable in inline mode)
 - [Media (oEmbed)](http://ckeditor.com/addon/oembed) (adds a toolbar button)
