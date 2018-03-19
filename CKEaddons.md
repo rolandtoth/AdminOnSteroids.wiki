@@ -11,6 +11,7 @@ You can select from these plugins to add to CKEditor enabled fields:
 - [Code Snippet](http://ckeditor.com/addon/codesnippet) (adds a toolbar button)
 - [Div](http://ckeditor.com/addon/div) (adds a toolbar button)
 - [Find](http://ckeditor.com/addon/find) (adds toolbar buttons)
+- [Indent](https://ckeditor.com/cke4/addon/indent) (adds toolbar buttons)
 - [Justify](http://ckeditor.com/addon/justify) (adds text-align toolbar buttons)
 - [Keep TextSelection](http://ckeditor.com/addon/textselection)
 - [Keystrokes](https://processwire.com/talk/topic/12768-anyone-successfully-added-ckeditor-shortcut-keys/?do=findComment&comment=116190)
