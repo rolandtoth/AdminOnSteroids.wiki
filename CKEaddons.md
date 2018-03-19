@@ -17,13 +17,14 @@ You can select from these plugins to add to CKEditor enabled fields:
 - [Link Files](https://github.com/Toutouwai/CkeLinkFiles) (adds a toolbar button)
 - [Link Hover](https://github.com/Toutouwai/linkhover)
 - [Magic Line](http://ckeditor.com/addon/magicline)
+- [Mathjax](https://ckeditor.com/cke4/addon/mathjax) (adds a toolbar button)
 - [Maximize](http://ckeditor.com/addon/maximize) (unavailable in inline mode)
 - [Media (oEmbed)](http://ckeditor.com/addon/oembed) (adds a toolbar button)
 - [Show Blocks](http://ckeditor.com/addon/showblocks) (adds a toolbar button)
-- [Table Cells Selection](http://ckeditor.com/addon/ckeditortablecellsselection)
+- [Token](https://github.com/rael9/token-replacement-ckeditor-plugin) (adds a toolbar button)
 
 If a plugin adds toolbar items then they will be added to the beginning of the toolbar.
-The order of the asmField items determine the order of the toolbar buttons.
+The asmField order determines the order of the toolbar buttons.
 
 The oEmbed plugin requires the "HTML purifier" to be turned off for the CKEditor field to work, otherwise iframes will be removed on saving the page.
 
