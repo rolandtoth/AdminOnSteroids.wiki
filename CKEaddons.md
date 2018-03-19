@@ -21,6 +21,7 @@ You can select from these plugins to add to CKEditor enabled fields:
 - [Mathjax](https://ckeditor.com/cke4/addon/mathjax) (adds a toolbar button)
 - [Maximize](http://ckeditor.com/addon/maximize) (unavailable in inline mode)
 - [Media (oEmbed)](http://ckeditor.com/addon/oembed) (adds a toolbar button)
+- [Open Link](https://ckeditor.com/cke4/addon/openlink)
 - [Show Blocks](http://ckeditor.com/addon/showblocks) (adds a toolbar button)
 - [Token](https://github.com/rael9/token-replacement-ckeditor-plugin) (adds a toolbar button)
 - [WordCount](https://ckeditor.com/cke4/addon/wordcount)
