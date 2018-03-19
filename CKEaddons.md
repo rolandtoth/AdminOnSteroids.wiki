@@ -23,6 +23,7 @@ You can select from these plugins to add to CKEditor enabled fields:
 - [Media (oEmbed)](http://ckeditor.com/addon/oembed) (adds a toolbar button)
 - [Open Link](https://ckeditor.com/cke4/addon/openlink)
 - [Show Blocks](http://ckeditor.com/addon/showblocks) (adds a toolbar button)
+- [Smaller Selection](https://ckeditor.com/cke4/addon/smallerselection)
 - [Token](https://github.com/rael9/token-replacement-ckeditor-plugin) (adds a toolbar button)
 - [WordCount](https://ckeditor.com/cke4/addon/wordcount)
 
