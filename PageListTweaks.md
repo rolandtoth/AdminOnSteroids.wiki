@@ -1,18 +1,34 @@
 *Pagelist related tweaks*
 
-- **Highlight rows on hover**: adds a slight background color on the hovered row. Works in pagelists and data tables (eg. Finder, modules list, etc). In pagelists an opened state item gets bold and a darker underline. 
+- **Highlight rows on hover**: adds a slight background color on the hovered row. Works in pagelists and data tables (eg. Finder, modules list, etc). In pagelists an opened state item gets bold and a darker underline.
+
 - **Show page IDs**: adds the page ID after each page name in a superscript (visible for superusers only)
-- **Add Delete button to delete page permanently**: adds a new extra action to pagelist items called "Delete". Clicking on this will show a confirmation link and clicking on this the page will be permanently deleted (bypassing the Trash). The feature is disabled on pages having child pages and it's visible for superusers only.
-- **Add Refresh button**: adds a new extra action to pagelist items called "Refresh". Clicking on this refresh the current page along with its children. This can be handy if you renamed a page or deleted it or its children in another browser tab, so you can refresh the branch without worrying to lose focus.
+
+- **Add Delete pagelist action button to delete page permanently**: adds a new extra action to pagelist items called "Delete". Clicking on this will show a confirmation link and clicking on this the page will be permanently deleted (bypassing the Trash). The feature is disabled on pages having child pages and it's visible for superusers only.
+
+- **Add Refresh button**: adds a new extra action to pagelist items called "Refresh". Clicking on this will refresh the current pagelist item along with its children. This can be handy if you renamed a page or deleted it or its children in another browser tab, so you can refresh the branch without worrying to lose focus.
+
+- **Add Sticky button to pagelist**: adds a new extra action to pagelist items called "Sticky". This action will increase the corresponding page's "sticky" field value so it will go to the top of the pagelist (beneath its parent). The module modifies the sort order of the pages by prepending `sort=-sticky` but keeps the existing template or parent level order too. This affects the admin pagelists only but you can use it on the frontend by using `sort=-sticky, sort=sort`, where the second sort can be arbitrary (keep "sort=sort" to retain the admin order). This feature requires a 
+global FieldtypeInteger field called "sticky" that will be installed if it's not available. If you would like to uninstall the global "sticky" field, disable this tweak and remove manually.
+
 - **Add unselect/restore buttons to PageListSelect**: a rewrite of Bernhard Baumrock's PageListSelectUnselectButton module which allows clearing of PageListSelect field value using a dedicated button. Additionally, this tweak adds a "restore" functionality too. Note that if there is no previous value to restore, the restore button will not show up. Many thanks for Bernhard for the idea and help!
+
 - **Icon-only pagelist actions**: hide pagelist action texts and use icons instead. The action text is shown as a title attribute. This setting also replaces Lister actions with icons.
+
 - **Use middle mouse click/ctrl+click to View/Edit page**: if enabled, middle-mouse click on pagelist item name will open the corresponding page in a new tab (frontend). Holding down the ctrl key on middle-mouse click will open the page for editing (also in a new tab). Besides regular pagelists Lister items are also supported. Both actions fire only if the View or Edit links ar available on the item. Some browsers may ask for a permission to open a new tab.
+
 - **Make active pagelist items bold**: when a pagelist item is clicked (opened) then it becomes bold to make it move visible.
+
 - **Always show pagelist actions**: show all (non-extra) pagelist items by default (non only on hover)
+
 - **Always show extra actions**: do not hide extra actions - note that extra icons will appear only after the first mouse hover on the pagelist row
+
 - **Allow markup tokens for "List of fields to display"**: enables adding custom markup to pagelist fields displayed. See details below.
+
 - **Add counters to pagelist items**: adds counters (01-...) before pagelist items, making it easy to see the the ordinal number of a page. Counters are reset on each branch.
+
 - **Show pagelist actions on full row hover**: makes pagelist actions visible on hovering anywhere in the pagelist, not only on the page title
+
 - **Add Trash action also for non-SuperUsers**: by default the Trash button is not available for non-SuperUsers but can be enabled here
 
 #### Allow markup tokens for "List of fields to display"
