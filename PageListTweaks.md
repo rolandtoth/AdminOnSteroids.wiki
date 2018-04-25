@@ -8,8 +8,11 @@
 
 - **Add Refresh button**: adds a new extra action to pagelist items called "Refresh". Clicking on this will refresh the current pagelist item along with its children. This can be handy if you renamed a page or deleted it or its children in another browser tab, so you can refresh the branch without worrying to lose focus.
 
-- **Add Sticky button to pagelist**: adds a new extra action to pagelist items called "Sticky". This action will increase the corresponding page's "sticky" field value so it will go to the top of the pagelist (beneath its parent). The module modifies the sort order of the pages by prepending `sort=-sticky` but keeps the existing template or parent level order too. This affects the admin pagelists only but you can use it on the frontend by using `sort=-sticky, sort=sort`, where the second sort can be arbitrary (keep "sort=sort" to retain the admin order). This feature requires a 
-global FieldtypeInteger field called "sticky" that will be installed if it's not available. If you would like to uninstall the global "sticky" field, disable this tweak and remove manually.
+- **Add Sticky button to pagelist**: adds a new extra action to pagelist items called "Sticky". This action will increase the page's "sticky" field value so it will go to the top of the pagelist (beneath its parent). If a page is set to "sticky" then you can unsticky it and the page will go back to its original position. On each sticky change the corresponding pagelist branch will refresh so you can immediately see the new sort order.
+
+The module modifies the sort order of the pages by prepending `sort=-sticky` but keeps the existing template or parent level order too. This affects the admin pagelists only but you can use it on the frontend by using `sort=-sticky, sort=sort`, where the second sort can be arbitrary (keep "sort=sort" to retain the admin order). 
+
+This tweak requires a global FieldtypeInteger field called "sticky" that will be installed if it's not available. If you would like to uninstall the global "sticky" field, disable this tweak and remove manually.
 
 - **Add unselect/restore buttons to PageListSelect**: a rewrite of Bernhard Baumrock's PageListSelectUnselectButton module which allows clearing of PageListSelect field value using a dedicated button. Additionally, this tweak adds a "restore" functionality too. Note that if there is no previous value to restore, the restore button will not show up. Many thanks for Bernhard for the idea and help!
 
