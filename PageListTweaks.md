@@ -63,13 +63,22 @@ This tweak adds a "date" filter to output human readable dates for date fields w
 
 Using the following syntax - only "|date" is required, the date format is optional, defaults to "%Y-%m-%d". See PHP's strftime function for the available placeholders.
 
-**Empty values**
-
-To avoid empty values (eg. showing "images:" followed by no value) the module will add the "Ø" (slashed zero) character. This makes it easier to see that the field in question is empty ("images: Ø").
- 
 ```
 ({date_created}|date:%Y/%m/%d)
 ```
+
+From version 1.9.3 it is possible to use ProcessWire's relative date formatting too, see documentation [here](https://processwire.com/api/ref/datetime/date/). For example, to add a "modified 2 hours ago by admin" to the pagelist, use this:
+
+```
+{title} [em][i]modified ({modified}|date:relative) by %modifiedUser%[/i][/em]
+```
+
+`%modifiedUser%` is a special token to be replaced by the user name who has modified the page the last time. You can also use `%createdUser%` if you need the user's name who originally created the page.
+
+
+**Empty values**
+
+To avoid empty values (eg. showing "images:" followed by no value) the module will add the "Ø" (slashed zero) character. This makes it easier to see that the field in question is empty ("images: Ø").
  
 If this tweak is disabled, the module will remove the markup tokens and date filters and show the original content.
  
