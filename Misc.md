@@ -28,6 +28,7 @@
   - **Load phone country library for input mask**: check this if you would like to add phone input masks. Contains all the available countries so load it only when needed (~250 Kb).
 - **Add button to check/uncheck all checkboxes (appears on hover)**: adds a small button above the first checkbox in an InputfieldCheckboxes field. Clicking on it will check or uncheck all checkboxes (if there is at least one unchecked, it will check all, otherwise unchecks all). The button shows a "tick" or an "X" icon depending on the checkboxes' state. If you would like to disable this on your checkboxes (eg. in a module) then add `data-no-checkall-checkboxes="1"` to the field.
 - **Use mini scrollbars (Chrome only)**: applies CSS styles to all admin scrollbars to make them smaller (main document scrollbar, sidebar, modals, ProcessWire and third party module panels and even CKEditor fields, etc).
+- **Show additional field details on Fields setup page**: add extra columns on Fields setup page showing description, notes, id and inputfield class.
 
 *Example input mask:
 
