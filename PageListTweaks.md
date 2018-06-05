@@ -4,7 +4,7 @@
 
 - **Show page IDs**: adds the page ID after each page name in a superscript (visible for superusers only)
 
-- **Add Delete pagelist action button to delete page permanently**: adds a new extra action to pagelist items called "Delete". Clicking on this will show a confirmation link and clicking on this the page will be permanently deleted (bypassing the Trash). The feature is disabled on pages having child pages and it's visible for superusers only.
+- **Add Delete pagelist action button to delete page permanently**: adds a new extra action to pagelist items called "Delete". Clicking on this will show a confirmation link and clicking on this the page will be permanently deleted (bypassing the Trash). The feature is disabled on pages having child pages and it's visible for superusers only. _Tip: hold Ctrl while clicking to skip the confirmation part._
 
 - **Add Refresh button**: adds a new extra action to pagelist items called "Refresh". Clicking on this will refresh the current pagelist item along with its children. This can be handy if you renamed a page or deleted it or its children in another browser tab, so you can refresh the branch without worrying to lose focus.
 
@@ -28,7 +28,7 @@
 
 - **Show pagelist actions on full row hover**: makes pagelist actions visible on hovering anywhere in the pagelist, not only on the page title
 
-- **Add Trash action also for non-SuperUsers**: by default the Trash button is not available for non-SuperUsers but can be enabled here
+- **Add Trash action also for non-SuperUsers**: by default the Trash button is not available for non-SuperUsers but can be enabled here. _Tip: hold Ctrl while clicking to skip the confirmation part._
 
 #### Allow markup tokens for "List of fields to display"
 
