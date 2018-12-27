@@ -29,7 +29,7 @@
 - **Add button to check/uncheck all checkboxes (appears on hover)**: adds a small button above the first checkbox in an InputfieldCheckboxes field. Clicking on it will check or uncheck all checkboxes (if there is at least one unchecked, it will check all, otherwise unchecks all). The button shows a "tick" or an "X" icon depending on the checkboxes' state. If you would like to disable this on your checkboxes (eg. in a module) then add `data-no-checkall-checkboxes="1"` to the field.
 - **Use mini scrollbars (Chrome only)**: applies CSS styles to all admin scrollbars to make them smaller (main document scrollbar, sidebar, modals, ProcessWire and third party module panels and even CKEditor fields, etc).
 - **Show additional field details on Fields setup page**: add extra columns on Fields setup page showing description, notes, id and inputfield class.
-- **Open Language Translator in a modal window**: if enabled, clicking on an "Edit" link on a file to translate (/admin/setup/languages/edit/?id=XXXX) will open the Language Translator in a modal window. The modal has a "Save" and "Save + Close" buttons. Closing the modal will refresh the corresponding section so the new values will show (eg. "10 phrases (3 blank)".
+- **Open Language Translator in a modal window**: if enabled, clicking on an "Edit" link on a file to translate (/admin/setup/languages/edit/?id=XXXX) will open the Language Translator in a modal window. The modal has a "Save" and "Save + Close" buttons. Closing the modal will refresh the corresponding section so the new values will show (eg. "10 phrases (3 blank)". The hotkey "ctrl+s" will trigger the Save button (only if saving is enabled in the Hotkeys submodule).
 
 *Example input mask:
 
