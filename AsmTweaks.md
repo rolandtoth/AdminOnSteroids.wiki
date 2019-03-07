@@ -16,6 +16,8 @@
 
   - **Keep list open after select**: do not close the options menu after selecting an item
 
+- **Show field types after name (for Fields asmSelect)**: appends fields' type (eg. "Textarea") and if available, the fields' inputfieldClass (eg. "CKEditor") to the fields' name in asmSelect option labels and to the rendered asmSelect bars. This way it's easier to see what type of field is behind the name, which may not reveal this info. This is available only in "Fields" asmSelects, eg. in a template edit page or in repeater matrix configuration screens. By default the field's type is rendered at the right side of the asmSelect bars, but it's removed when this tweak is enabled to avoid displaying it twice.
+
   - **Keep search term after select**: if asmSelect search box tweak is enabled this setting controls whether the typed search term should be kept after pressing Enter. If checked you can continue search where you were left off, which can be handy eg. if you prefix your field names. Works only if _Keep list open after select_ is unchecked.
 
 *asmSelect with search box, placeholder and limit:*
