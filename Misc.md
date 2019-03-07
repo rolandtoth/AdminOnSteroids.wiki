@@ -1,5 +1,13 @@
 *Miscellaneous tweaks*
 
+- **Add data-attributes to field wrappers containing field name, id, type, etc**: Adds the following data attributes to the wrapper of each field to make admin customizations more simple:
+  - data-field-id: $field->id
+  - data-field-name: $field->name
+  - data-field-type: $field->type
+  - data-field-tags: $field->tags
+  - data-field-flags: $field->flags
+  - data-field-inputfieldclass: $field->inputfieldClass
+
 - **Disable all admin animations**: Disable all CSS and JavaScript animations in the admin to make things feel more snappy.
 
 - **Add helper buttons to batch field add/remove confirmation pages**: when selecting fields for deletion, the confirmation page will show an extra button "Check All". This can be used to check/uncheck all items for deletion. The same "Check all" button is available for the abandoned translations too. Additionally, when adding a field to multiple templates, this tweak will add a button next to the active "Add field before/after field ..." dropdown to update all dropdowns with the currently selected value (if applicable). Eg. after selecting "After body" in on dropdown you can update all other dropdowns to "After body". Furthermore, if there's only one select box it will be expanded to make it easier to select an item.
