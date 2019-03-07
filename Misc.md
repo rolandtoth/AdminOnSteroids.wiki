@@ -1,12 +1,12 @@
 *Miscellaneous tweaks*
 
 - **Add data-attributes to field wrappers containing field name, id, type, etc**: Adds the following data attributes to the wrapper of each field to make admin customizations more simple:
-  - data-field-id: $field->id
-  - data-field-name: $field->name
-  - data-field-type: $field->type
-  - data-field-tags: $field->tags
-  - data-field-flags: $field->flags
-  - data-field-inputfieldclass: $field->inputfieldClass
+  - data-field-id: `$field->id`
+  - data-field-name: `$field->name`
+  - data-field-type: `$field->type`
+  - data-field-tags: `$field->tags`
+  - data-field-flags: v$field->flags`
+  - data-field-inputfieldclass: `$field->inputfieldClass`
 
 - **Disable all admin animations**: Disable all CSS and JavaScript animations in the admin to make things feel more snappy.
 
