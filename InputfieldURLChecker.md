@@ -11,4 +11,4 @@ Note: for button modes you can use the middle mouse button to open the URL in a 
 
 *Test link button added to an URL field:*
 
-![InputfieldURLChecker](https://rolandtoth.hu/pic/aos/aos-inputfieldurlchecker.png "InputfieldURLChecker")
+![InputfieldURLChecker](http://pic.rolandtoth.hu/aos/aos-inputfieldurlchecker.png "InputfieldURLChecker")
