@@ -84,13 +84,13 @@ If this tweak is disabled, the module will remove the markup tokens and date fil
  
 *Pagelist markup:*
 
-![PageListMarkup](https://rolandtoth.hu/pic/aos/aos-pagelistmarkup.png "PageListMarkup")
+![PageListMarkup](http://pic.rolandtoth.hu/aos/aos-pagelistmarkup.png "PageListMarkup")
 
 
 *Pagelist unselect in action:*
 
-![PageListUnselect](https://rolandtoth.hu/pic/aos/aos-pagelistunselect.png "PageListUnselect")
+![PageListUnselect](http://pic.rolandtoth.hu/aos/aos-pagelistunselect.png "PageListUnselect")
 
 *PageListTweaks:*
 
-![PageListTweaks](https://rolandtoth.hu/pic/aos/aos-pagelisttweaks.png "PageListTweaks")
+![PageListTweaks](http://pic.rolandtoth.hu/aos/aos-pagelisttweaks.png "PageListTweaks")
