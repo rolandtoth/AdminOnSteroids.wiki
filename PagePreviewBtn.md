@@ -4,4 +4,4 @@ When enabled, an "eye" icon will be added next to the page title that links to t
 
 *Page preview button after page title:*
 
-![PagePreviewBtn](https://rolandtoth.hu/pic/aos/aos-pagepreviewbtn.png "PagePreviewBtn")
+![PagePreviewBtn](http://pic.rolandtoth.hu/aos/aos-pagepreviewbtn.png "PagePreviewBtn")
