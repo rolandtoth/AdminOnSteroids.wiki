@@ -9,4 +9,4 @@
 
 *Overlay and flashing save icon after hitting ctrl+s:*
 
-![Hotkeys](https://rolandtoth.hu/pic/aos/aos-hotkeys-save-overlay.png "Hotkeys")
+![Hotkeys](http://pic.rolandtoth.hu/aos/aos-hotkeys-save-overlay.png "Hotkeys")
