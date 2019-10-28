@@ -37,7 +37,7 @@ The Keep TextSelection plugin currently doesn't work with the dialog source mode
 
 *CKEaddons configuration section:*
 
-![CKEaddons](https://rolandtoth.hu/pic/aos/aos-ckeaddons.png "CKEaddons")
+![CKEaddons](http://pic.rolandtoth.hu/aos/aos-ckeaddons.png "CKEaddons")
 
 **Skin**
 
@@ -47,7 +47,7 @@ Note that the setting "Enabled fields" has no effect on the skin.
 
 *CKEditor field toolbar with extra plugins and LightWire skin:*
 
-![CKEaddons-editor](https://rolandtoth.hu/pic/aos/aos-ckeaddons-editor.png "CKEaddons-editor")
+![CKEaddons-editor](http://pic.rolandtoth.hu/aos/aos-ckeaddons-editor.png "CKEaddons-editor")
 
 **Enabled fields**
 
