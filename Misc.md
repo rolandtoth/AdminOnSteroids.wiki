@@ -59,15 +59,15 @@
 
 *Admin language switcher:*
 
-![AdminLangSwitcher](https://rolandtoth.hu/pic/aos/aos-adminlangswitcher.png "AdminLangSwitcher")
+![AdminLangSwitcher](http://pic.rolandtoth.hu/aos/aos-adminlangswitcher.png "AdminLangSwitcher")
 
 *Hovering on the Save button when HoverDropdown is enabled:*
 
-![HoverDropdown](https://rolandtoth.hu/pic/aos/aos-hoversavedropdown.png "HoverDropdown")
+![HoverDropdown](http://pic.rolandtoth.hu/aos/aos-hoversavedropdown.png "HoverDropdown")
 
 *Admin columns example:*
 
-![AdminColumns](https://rolandtoth.hu/pic/aos/aos-admincolumns.png "AdminColumns")
+![AdminColumns](http://pic.rolandtoth.hu/aos/aos-admincolumns.png "AdminColumns")
 
 Putting the "aos_column_break" field inside a tab is not allowed. See how to add columns to tabs below.
 
@@ -112,18 +112,18 @@ However, you can navigate paginated tables using ctrl+right and ctrl+left hotkey
 
 *Extra Check All/Remove all button on confirmation page:*
 
-![RemoveAllFields](https://rolandtoth.hu/pic/aos/aos-remove-all-fields.png "RemoveAllFields")
+![RemoveAllFields](http://pic.rolandtoth.hu/aos/aos-remove-all-fields.png "RemoveAllFields")
 
 *Centered login page:*
 
-![CenterLogin](https://rolandtoth.hu/pic/aos/aos-centerlogin.png "CenterLogin")
+![CenterLogin](http://pic.rolandtoth.hu/aos/aos-centerlogin.png "CenterLogin")
 
 *Filter boxes on various places:*
 
-![FilterboxFields](https://rolandtoth.hu/pic/aos/aos-dtfilter-fields.png "FilterboxFields")
+![FilterboxFields](http://pic.rolandtoth.hu/aos/aos-dtfilter-fields.png "FilterboxFields")
 
-![FilterboxBCE](https://rolandtoth.hu/pic/aos/aos-dtfilter-bce.png "FilterboxBCE")
+![FilterboxBCE](http://pic.rolandtoth.hu/aos/aos-dtfilter-bce.png "FilterboxBCE")
 
-![FilterboxPermissions](https://rolandtoth.hu/pic/aos/aos-dtfilter-permissions.png "FilterboxPermissions")
+![FilterboxPermissions](http://pic.rolandtoth.hu/aos/aos-dtfilter-permissions.png "FilterboxPermissions")
 
-![FilterboxTranslator](https://rolandtoth.hu/pic/aos/aos-filterbox-translator.png "FilterboxTranslator")
+![FilterboxTranslator](http://pic.rolandtoth.hu/aos/aos-filterbox-translator.png "FilterboxTranslator")
