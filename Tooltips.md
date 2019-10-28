@@ -1,11 +1,19 @@
-*Hide field descriptions and notes to tooltips*
+*Apply Reno theme tweaks*
 
-Hide field descriptions and notes to an icon and show them on hover in a tooltip. To freeze the tooltip, double click on the icons.
+A few usability mods targetting the Reno admin theme.
 
-- **Enable for field descriptions**: allow moving field description to an icon
-- **Enable for field notes**: allow moving field notes to an icon
-- **Use overlay style**: when checked, the tooltip will cover the entire area of the field. This eliminates the z-index issues of the traditional tooltip style (other page elements may partly cover the tooltip).
+- **Sticky header**: stick the header to the top of the browser window so it stays in place when scrolling down
+- **Compact sticky header**: hide the masthead to save vertical space. Search field and top naviation links are moved to the header, plus the main form tabs are set to fixed position (sticky). Available only if sticky header is on.
+- **Sticky sidebar**: stick the sidebar to the top to make it always visible
+- **Autohide sidebar on left**: auto hide the sidebar so it's accessible by moving the mouse to the left side of the screen
+- **Always show sidebar items (disable accordion)**: make sidebar submenus more compact and do not hide them
+- **Inline sidebar items instead of stacking**: check this if you would like sidebar items to appear next to each other and not in full row. This results in a much lower sidebar if you have many items in it.
+- **Single click sidebar headers**: by default the sidebar header links need double-click to open the corresponding menu page because single click is used by the accordion. This tweak will remove this limitation. It's available only if "Always show sidebar items" tweak is on.
+- **Always show search field**: make the search field always available
+- **Hide sidebar quick links (flash icons)**: this will hide the quicklink icons from the sidebar. Use this if you don't use this feature and/or you would like to make easier to click on submenu items
+- **Use narrow pagelist rows**: reduce the space between the main pagelist rows to save space
+- **Move notice close buttons to the left**: put the close button of the notice message to the left for easier access
 
-*Description tooltip:*
+*Admin screenshot with sticky/compact header and various other RenoTweaks enabled:*
 
-![Tooltips](https://rolandtoth.hu/pic/aos/aos-tooltips.png "Tooltips")
+![RenoTweaks](http://pic.rolandtoth.hu/aos/aos-renotweaks.png "RenoTweaks")
