@@ -14,12 +14,12 @@ Note that this template edit link doesn't respect the target you've set in the m
 
 *Template edit link when hovering on a page title:*
 
-![TemplateEditLink](https://rolandtoth.hu/pic/aos/aos-templateeditlink.png "TemplateEditLink")
+![TemplateEditLink](http://pic.rolandtoth.hu/aos/aos-templateeditlink.png "TemplateEditLink")
 
 *Template edit link on pagelist:*
 
-![TemplateEditLinkPagelist](https://rolandtoth.hu/pic/aos/aos-templateeditlink-pagelist.png "TemplateEditLinkPagelist")
+![TemplateEditLinkPagelist](http://pic.rolandtoth.hu/aos/aos-templateeditlink-pagelist.png "TemplateEditLinkPagelist")
 
 *Edit link on field hover:*
 
-![FieldEditLink](https://rolandtoth.hu/pic/aos/aos-fieldeditlink.png "FieldEditLink")
+![FieldEditLink](http://pic.rolandtoth.hu/aos/aos-fieldeditlink.png "FieldEditLink")
