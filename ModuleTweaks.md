@@ -9,16 +9,16 @@
 
 *Screenshot of compact module list:*
 
-![CompactModuleList](https://rolandtoth.hu/pic/aos/aos-compactmodulelist.png "CompactModuleList")
+![CompactModuleList](http://pic.rolandtoth.hu/aos/aos-compactmodulelist.png "CompactModuleList")
 
 *Filtering modules - "Site" and "Configure" tabs have matching items:*
 
-![ModuleFilter](https://rolandtoth.hu/pic/aos/aos-modulefilter.png "ModuleFilter")
+![ModuleFilter](http://pic.rolandtoth.hu/aos/aos-modulefilter.png "ModuleFilter")
 
 *AdminDataTable filter using on single table:*
 
-![AdminDataTableSingle](https://rolandtoth.hu/pic/aos/aos-dtfilter-permissions.png "AdminDataTableSingle")
+![AdminDataTableSingle](http://pic.rolandtoth.hu/aos/aos-dtfilter-permissions.png "AdminDataTableSingle")
 
 *AdminDataTable filter using on multiple tables (filtering tagged Fields, using keywords "body" AND "email":*
 
-![AdminDataTableMulti](https://rolandtoth.hu/pic/aos/aos-dtfilter-fields.png "AdminDataTableMulti")
+![AdminDataTableMulti](http://pic.rolandtoth.hu/aos/aos-dtfilter-fields.png "AdminDataTableMulti")
