@@ -27,4 +27,4 @@ Tip: to use smaller thumbs, set "Use narrow pagelist rows" (RenoTweaks). The Def
 
 *Right-aligned pagelist thumbs (with narrow pagelist rows ON):*
 
-![PageListThumbs](https://rolandtoth.hu/pic/aos/aos-pagelistthumbs.png "PageListThumbs")
+![PageListThumbs](http://pic.rolandtoth.hu/aos/aos-pagelistthumbs.png "PageListThumbs")
