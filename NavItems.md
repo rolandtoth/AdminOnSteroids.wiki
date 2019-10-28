@@ -30,7 +30,7 @@ Some of the pages under the "Admin" page may not work correctly.
 
 *Custom navigation items after item "Recent":*
 
-![NavItems](https://rolandtoth.hu/pic/aos/aos-navitems.png "NavItems")
+![NavItems](http://pic.rolandtoth.hu/aos/aos-navitems.png "NavItems")
 
 **Submenus**
 
