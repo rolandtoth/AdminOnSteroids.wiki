@@ -32,7 +32,7 @@ If a submodule is configurable, its panel has a "cog" icon in the bottom-right c
 
 *Available submodules (v0.8.3):*
 
-![Submodules](https://rolandtoth.hu/pic/aos/aos-submodules.png "Submodules")
+![Submodules](http://pic.rolandtoth.hu/aos/aos-submodules.png "Submodules")
 
 For each submodule's documentation see their wiki pages, accessible from the "Pages" sidebar on the right here at GitHub.
 
@@ -44,7 +44,7 @@ By default each submodule is available for all roles. Adding a role will restric
 
 *Roles dropdown:*
 
-![Roles](https://rolandtoth.hu/pic/aos/aos-roles.png "Roles")
+![Roles](http://pic.rolandtoth.hu/aos/aos-roles.png "Roles")
 
 Notes:
 
@@ -120,7 +120,7 @@ Use the "Check" button to check if the asset URL you added is valid (available f
 
 *Paths to custom assets:*
 
-![AssetPaths](https://rolandtoth.hu/pic/aos/aos-assetpaths.png "AssetPaths")
+![AssetPaths](http://pic.rolandtoth.hu/aos/aos-assetpaths.png "AssetPaths")
 
 ### Branding logo
 
