@@ -16,4 +16,4 @@ A few usability mods targetting the Reno admin theme.
 
 *Admin screenshot with sticky/compact header and various other RenoTweaks enabled:*
 
-![RenoTweaks](https://rolandtoth.hu/pic/aos/aos-renotweaks.png "RenoTweaks")
+![RenoTweaks](http://pic.rolandtoth.hu/aos/aos-renotweaks.png "RenoTweaks")
