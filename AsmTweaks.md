@@ -22,13 +22,13 @@
 
 *asmSelect with search box, placeholder and limit:*
 
-![asmSelect Search box](https://rolandtoth.hu/pic/aos/aos-asmselectbox.png "asmSelect Search box")
+![asmSelect Search box](http://pic.rolandtoth.hu/aos/aos-asmselectbox.png "asmSelect Search box")
 
 *asmSelect with a few AsmTweaks enabled:*
 
-![AsmTweaks](https://rolandtoth.hu/pic/aos/aos-asmtweaks.png "AsmTweaks")
+![AsmTweaks](http://pic.rolandtoth.hu/aos/aos-asmtweaks.png "AsmTweaks")
 
 *Template editor width divisions:*
 
-![Width divisions](https://rolandtoth.hu/pic/aos/aos-width-divisions.png "Width divisions")
+![Width divisions](http://pic.rolandtoth.hu/aos/aos-width-divisions.png "Width divisions")
 
