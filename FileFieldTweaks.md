@@ -8,8 +8,8 @@
 
 *Filter box and download asset link:*
 
-![FilefieldTweaks](https://rolandtoth.hu/pic/aos/aos-filefieldtweaks.png "FilefieldTweaks")
+![FilefieldTweaks](http://pic.rolandtoth.hu/aos/aos-filefieldtweaks.png "FilefieldTweaks")
 
 *Show image titles in the image select dialog:*
 
-![ShowImageTitles](https://rolandtoth.hu/pic/aos/aos-filefieldtweaks-imagetitles.png "ShowImageTitles")
+![ShowImageTitles](http://pic.rolandtoth.hu/aos/aos-filefieldtweaks-imagetitles.png "ShowImageTitles")
